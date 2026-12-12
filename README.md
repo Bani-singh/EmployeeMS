@@ -1,69 +1,163 @@
-# Employee Management System
-> This Employee Management System is created using Java, with SQL and JDBC for database integration and a GUI made from Swing components.
+# 👥 Employee Management System (EMS)
 
-## Video overview
-For a video overview and walkthrough of the system, [click here.](https://youtu.be/4W24xYVc0Hc)
+A full-stack Employee Management System built using the MERN stack and Tailwind CSS. The application is designed to simplify employee record management through an organized and user-friendly interface.
 
-## What have I learnt?
-Whilst doing this project I have taught myself some new skills, these are:
-* Knowledge in databases, such the differences between `RDBMS` and `DBMS`
-* Basic `SQL Syntax` along with how to use `SQL Workbench`
-* `Swing` for Java for creating `GUIs` by using `LayoutManagers` without the help of a design window
-* What `JDBC` does and how it is used
-* Enhanced my `OOP` knowledge
-* Understood the importance of `planning a project`
-* Gained understanding and insight into the `software development process`
-* How to create and use a `Javadoc`
+## 🚀 Project Overview
 
-## Features
-> This project has two sides, an `HR` side and a `Non HR`.
+The Employee Management System provides a centralized platform for managing employee information. It uses React.js for the frontend, Node.js and Express.js for backend development, and MongoDB for data storage.
 
-### Login Page
-* Login to your account on the `HR side` or the `Non HR` side based on your account access level
+The project demonstrates full-stack web development, frontend-backend integration, database management, and responsive UI design.
 
-### The HR features includes:
-#### Employee Details
-* Employee detail `search` and `edit`
+## ✨ Key Features
 
-#### Employee Actions
-* `Add employee` and `create a login` so they can access the system
-* `Remove employee` so their details are removed and can no longer access the system
+### 👤 Employee Management
+- Add new employee records.
+- View employee information.
+- Update existing employee details.
+- Delete employee records.
+- Maintain organized employee data.
 
-#### Holidays
-* `Accept/Decline` holiday requests made by a `Non HR member`
-* `View all` Accepted, Declined and Pending holidays
-* `Search` for a specific employee's requested holidays
+### 🖥️ User Interface
+- Clean and user-friendly interface.
+- Responsive design.
+- Tailwind CSS-based styling.
+- Easy navigation and interaction.
 
-#### Overtime
-* `Accept/Decline` overtime request, reflects automatically in the employees salary
-* `View` overtime requests made by `individuals`, or for the `whole system`
-* `Search` for a specific employee's requested overtimes
+### 🗄️ Database Management
+- MongoDB for storing employee records.
+- Backend integration using Express.js.
+- Structured data handling.
 
-#### Meetings
-* `Accept/Decline` requests for a meeting
-* `View` meetings made by `all employees` or view a `single employee`
-* `Search` for a specific employee's requested meetings
-***
-### The Non HR features includes:
-#### Employee Details
-* `Edit` your own details
+## 🛠️ Tech Stack
 
-#### Holidays
-* `Create` a holiday request for HR to accept
-* `View` your `Accepted`, `Declined` and `Pending` holidays
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Node.js | Backend runtime |
+| Express.js | Backend framework |
+| MongoDB | Database |
+| Tailwind CSS | UI styling |
+| JavaScript | Application functionality |
+| Git & GitHub | Version control |
 
-#### Overtime
-* `Submit` overtime request, reflects automatically in your salary
-* `View` your submitted overtime requests
+## 📂 Project Structure
 
-#### Meetings
-* `Request` a meeting for HR to `accept` or `decline`
-* `View` meetings made by yourself and see their `current status`
-> When an employee who is not a member of HR makes a request, a meeting for example, the request will be pending, and a member of HR can choose to accept or decline it
+```text
+Employee-Management-System/
+│
+├── client/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── ...
+│
+├── server/
+│   ├── configs/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── package.json
+│   └── ...
+│
+└── README.md
+```
 
-## Setup and Installation
-1. Clone repository to download all files
-2. Make sure you have JDBC installed and connected to your SQL server using `port 2206`
-3. Go to the package `Database` then follow to the file `LoginInformation`. Here enter your root SQL password
-4. Run the `CreateDatabase` SQL file, then the `GUIRunner` file within the `GUI` package
-5. Enjoy messing around with the project!
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd Employee-Management-System
+```
+
+### 3. Install Frontend Dependencies
+
+```bash
+cd client
+npm install
+```
+
+### 4. Install Backend Dependencies
+
+Open another terminal:
+
+```bash
+cd server
+npm install
+```
+
+### 5. Configure Environment Variables
+
+Create a `.env` file inside the server folder and add the environment variables required by your application.
+
+Example:
+
+```env
+MONGODB_URI=<your-mongodb-connection-string>
+PORT=<your-server-port>
+```
+
+Use the exact variable names expected by your backend code. Never upload database credentials or secret keys to GitHub.
+
+### 6. Run the Application
+
+Start the backend using the command configured in the server's `package.json`.
+
+For example:
+
+```bash
+npm run server
+```
+
+Start the frontend in another terminal:
+
+```bash
+cd client
+npm run dev
+```
+
+Open the local URL displayed by Vite in your browser.
+
+## 🎯 Project Objectives
+
+- Simplify employee record management.
+- Provide centralized employee information.
+- Perform CRUD operations efficiently.
+- Understand full-stack application development.
+- Integrate React frontend with a Node.js backend.
+- Store and manage data using MongoDB.
+
+## 🔮 Future Enhancements
+
+- Employee attendance tracking.
+- Role-based access control.
+- Employee performance management.
+- Search and filter functionality.
+- Employee dashboard and analytics.
+- Salary and payroll management.
+
+## 👩‍💻 Developer
+
+**Bani Singh**
+
+B.Tech – Computer Science and Engineering  
+National Institute of Technology (NIT) Manipur
+
+- GitHub: [Bani-singh](https://github.com/Bani-singh)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/bani-singh-831421366/)
+
+---
+
+<p align="center">
+  ⭐ If you find this project useful, consider giving it a star!
+</p>
+
+<p align="center">
+  <b>Built with ❤️ using the MERN Stack</b>
+</p>
